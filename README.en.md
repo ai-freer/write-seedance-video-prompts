@@ -188,4 +188,4 @@ Before publishing:
 
 ## License
 
-The original skill, documentation, and templates in this repository are licensed under the [MIT License](LICENSE), with copyright attributed to `ai-freer`. Preserve the copyright and license notices when redistributing. Third-party manuals, trademarks, and referenced assets are not covered by this repository's MIT license.
+The original skill, documentation, and templates in this repository are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`), with copyright attributed to `ai-freer`. The full license text is in this repository's [`LICENSE`](LICENSE); the canonical text is [MITNC v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE). Preserve the copyright and license notices when redistributing. Third-party manuals, trademarks, and referenced assets are not covered by this repository's MITNC-1.0 license.

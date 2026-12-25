@@ -188,4 +188,4 @@ Seedance 2.5 能力基线来自[官方使用手册](https://bytedance.larkoffice
 
 ## 许可证
 
-本仓库原创 Skill、文档和模板采用 [MIT License](LICENSE)，版权署名为 `ai-freer`。再分发时请保留版权及许可声明。第三方手册、商标及引用素材不包含在本仓库的 MIT 授权范围内。
+本仓库原创 Skill、文档和模板采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`），版权署名为 `ai-freer`。许可证全文见本仓库 [`LICENSE`](LICENSE)，规范文本见 [MITNC v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。再分发时请保留版权及许可声明。第三方手册、商标及引用素材不包含在本仓库的 MITNC-1.0 授权范围内。
